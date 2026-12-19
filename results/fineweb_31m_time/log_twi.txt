@@ -1,0 +1,30 @@
+twi s1: ne-embedding parametri 30,937,344
+W1213 18:00:57.027000 1262571 twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/0] Not enough SMs to use max_autotune_gemm mode
+  twi s1 step 0 train 10.931 val 10.897 ppl 54036.0 (23s, trening-sat 0s)
+  twi s1 step 500 train 6.024 val 5.863 ppl 351.8 (132s, trening-sat 104s)
+  twi s1 step 1000 train 5.343 val 5.333 ppl 207.0 (240s, trening-sat 210s)
+  twi s1 step 1500 train 5.162 val 5.024 ppl 152.0 (349s, trening-sat 316s)
+  twi s1 step 2000 train 4.961 val 4.841 ppl 126.6 (458s, trening-sat 421s)
+  twi s1 step 2500 train 4.946 val 4.728 ppl 113.0 (567s, trening-sat 527s)
+  twi s1 step 3000 train 4.723 val 4.631 ppl 102.6 (676s, trening-sat 633s)
+  twi s1 step 3500 train 4.600 val 4.564 ppl 95.9 (784s, trening-sat 739s)
+  twi s1 step 4000 train 4.568 val 4.505 ppl 90.5 (893s, trening-sat 845s)
+  twi s1 step 4500 train 4.450 val 4.455 ppl 86.0 (1002s, trening-sat 951s)
+  twi s1 step 5000 train 4.502 val 4.403 ppl 81.7 (1110s, trening-sat 1056s)
+  twi s1 step 5500 train 4.352 val 4.354 ppl 77.8 (1219s, trening-sat 1162s)
+  twi s1 step 6000 train 4.572 val 4.319 ppl 75.1 (1328s, trening-sat 1268s)
+  twi s1 step 6500 train 4.337 val 4.271 ppl 71.6 (1436s, trening-sat 1373s)
+  twi s1 step 7000 train 4.176 val 4.233 ppl 68.9 (1545s, trening-sat 1479s)
+  twi s1 step 7500 train 3.973 val 4.196 ppl 66.4 (1653s, trening-sat 1585s)
+  twi s1 step 8000 train 4.026 val 4.162 ppl 64.2 (1762s, trening-sat 1690s)
+  twi s1 step 8500 train 4.316 val 4.136 ppl 62.6 (1870s, trening-sat 1796s)
+  twi s1 step 9000 train 4.231 val 4.113 ppl 61.1 (1979s, trening-sat 1902s)
+  twi s1 step 9500 train 4.121 val 4.093 ppl 59.9 (2088s, trening-sat 2007s)
+  twi s1 step 10000 train 4.190 val 4.080 ppl 59.1 (2196s, trening-sat 2113s)
+  twi s1 step 10500 train 4.125 val 4.070 ppl 58.6 (2305s, trening-sat 2219s)
+  twi s1 step 11000 train 3.974 val 4.066 ppl 58.3 (2413s, trening-sat 2324s)
+EVAL twi s1 L=512 val_ppl=58.48 test_ppl=63.51 last512=63.51
+EVAL twi s1 L=1024 val_ppl=56.18 test_ppl=60.91 last512=58.40
+EVAL twi s1 L=2048 val_ppl=55.29 test_ppl=59.90 last512=58.73
+EVAL twi s1 L=4096 val_ppl=55.11 test_ppl=59.63 last512=58.74
+EVAL twi s1 L=8192 val_ppl=55.42 test_ppl=59.87 last512=57.95

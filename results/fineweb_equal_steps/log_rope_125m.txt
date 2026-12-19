@@ -1,0 +1,40 @@
+rope s1: ne-embedding parametri 100,898,304
+W1215 09:12:10.737000 2409549 twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/0] Not enough SMs to use max_autotune_gemm mode
+  rope s1 step 0 train 10.996 val 10.807 ppl 49388.5 (11s, trening-sat 0s)
+  rope s1 step 1000 train 5.509 val 5.500 ppl 244.6 (402s, trening-sat 0s)
+  rope s1 step 2000 train 5.156 val 5.037 ppl 154.1 (793s, trening-sat 0s)
+  rope s1 step 3000 train 4.900 val 4.810 ppl 122.7 (1184s, trening-sat 0s)
+  rope s1 step 4000 train 4.734 val 4.668 ppl 106.5 (1577s, trening-sat 0s)
+  rope s1 step 5000 train 4.695 val 4.576 ppl 97.2 (1968s, trening-sat 0s)
+  rope s1 step 6000 train 4.729 val 4.491 ppl 89.2 (2359s, trening-sat 0s)
+  rope s1 step 7000 train 4.357 val 4.419 ppl 83.0 (2753s, trening-sat 0s)
+  rope s1 step 8000 train 4.233 val 4.370 ppl 79.1 (3144s, trening-sat 0s)
+  rope s1 step 9000 train 4.447 val 4.323 ppl 75.4 (3535s, trening-sat 0s)
+  rope s1 step 10000 train 4.361 val 4.276 ppl 71.9 (3928s, trening-sat 0s)
+  rope s1 step 11000 train 4.148 val 4.224 ppl 68.3 (4319s, trening-sat 0s)
+  rope s1 step 12000 train 4.415 val 4.197 ppl 66.5 (4710s, trening-sat 0s)
+  rope s1 step 13000 train 4.313 val 4.172 ppl 64.9 (5104s, trening-sat 0s)
+  rope s1 step 14000 train 4.198 val 4.134 ppl 62.4 (5495s, trening-sat 0s)
+  rope s1 step 15000 train 4.116 val 4.094 ppl 60.0 (5886s, trening-sat 0s)
+  rope s1 step 16000 train 4.159 val 4.068 ppl 58.5 (6280s, trening-sat 0s)
+  rope s1 step 17000 train 4.067 val 4.036 ppl 56.6 (6671s, trening-sat 0s)
+  rope s1 step 18000 train 4.072 val 4.001 ppl 54.7 (7062s, trening-sat 0s)
+  rope s1 step 19000 train 3.980 val 3.967 ppl 52.8 (7455s, trening-sat 0s)
+  rope s1 step 20000 train 4.116 val 3.936 ppl 51.2 (7847s, trening-sat 0s)
+  rope s1 step 21000 train 3.916 val 3.906 ppl 49.7 (8238s, trening-sat 0s)
+  rope s1 step 22000 train 3.932 val 3.877 ppl 48.3 (8631s, trening-sat 0s)
+  rope s1 step 23000 train 3.979 val 3.854 ppl 47.2 (9022s, trening-sat 0s)
+  rope s1 step 24000 train 3.946 val 3.830 ppl 46.0 (9413s, trening-sat 0s)
+  rope s1 step 25000 train 3.892 val 3.806 ppl 45.0 (9807s, trening-sat 0s)
+  rope s1 step 26000 train 3.844 val 3.790 ppl 44.2 (10198s, trening-sat 0s)
+  rope s1 step 27000 train 3.833 val 3.780 ppl 43.8 (10589s, trening-sat 0s)
+  rope s1 step 28000 train 3.876 val 3.770 ppl 43.4 (10983s, trening-sat 0s)
+  rope s1 step 29000 train 3.881 val 3.767 ppl 43.2 (11374s, trening-sat 0s)
+  rope s1 step 29999 train 3.795 val 3.764 ppl 43.1 (11764s, trening-sat 0s)
+EVAL rope s1 L=512 val_ppl=43.29 test_ppl=46.87 last512=46.87
+EVAL rope s1 L=1024 val_ppl=53.39 test_ppl=57.74 last512=71.22
+EVAL rope s1 L=4096 val_ppl=224.32 test_ppl=236.45 last512=681.44
+EVAL rope s1 L=8192 val_ppl=429.23 test_ppl=449.79 last512=963.47
+EVAL_YARN rope s1 L=1024 test_ppl=45.39
+EVAL_YARN rope s1 L=4096 test_ppl=48.37
+EVAL_YARN rope s1 L=8192 test_ppl=51.76

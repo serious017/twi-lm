@@ -1,0 +1,37 @@
+alibi s2: ne-embedding parametri 13,092,096
+  alibi s2 step 0 train 10.875 val 10.834 ppl 50738.7 (3s, trening-sat 0s)
+  alibi s2 step 500 train 5.476 val 5.512 ppl 247.7 (72s, trening-sat 66s)
+  alibi s2 step 1000 train 4.938 val 4.985 ppl 146.2 (141s, trening-sat 133s)
+  alibi s2 step 1500 train 4.797 val 4.731 ppl 113.4 (210s, trening-sat 200s)
+  alibi s2 step 2000 train 4.543 val 4.529 ppl 92.7 (279s, trening-sat 267s)
+  alibi s2 step 2500 train 4.373 val 4.395 ppl 81.0 (347s, trening-sat 335s)
+  alibi s2 step 3000 train 4.467 val 4.306 ppl 74.2 (416s, trening-sat 402s)
+  alibi s2 step 3500 train 4.349 val 4.238 ppl 69.2 (485s, trening-sat 469s)
+  alibi s2 step 4000 train 4.111 val 4.191 ppl 66.1 (554s, trening-sat 536s)
+  alibi s2 step 4500 train 4.240 val 4.133 ppl 62.4 (623s, trening-sat 603s)
+  alibi s2 step 5000 train 3.815 val 4.097 ppl 60.2 (691s, trening-sat 671s)
+  alibi s2 step 5500 train 4.338 val 4.064 ppl 58.2 (760s, trening-sat 738s)
+  alibi s2 step 6000 train 3.899 val 4.013 ppl 55.3 (829s, trening-sat 805s)
+  alibi s2 step 6500 train 4.180 val 3.993 ppl 54.2 (898s, trening-sat 872s)
+  alibi s2 step 7000 train 4.100 val 3.964 ppl 52.7 (967s, trening-sat 939s)
+  alibi s2 step 7500 train 3.979 val 3.937 ppl 51.3 (1036s, trening-sat 1006s)
+  alibi s2 step 8000 train 3.954 val 3.897 ppl 49.2 (1104s, trening-sat 1074s)
+  alibi s2 step 8500 train 4.125 val 3.867 ppl 47.8 (1173s, trening-sat 1141s)
+  alibi s2 step 9000 train 3.929 val 3.846 ppl 46.8 (1242s, trening-sat 1208s)
+  alibi s2 step 9500 train 3.765 val 3.818 ppl 45.5 (1311s, trening-sat 1275s)
+  alibi s2 step 10000 train 3.810 val 3.803 ppl 44.8 (1380s, trening-sat 1342s)
+  alibi s2 step 10500 train 3.916 val 3.771 ppl 43.4 (1448s, trening-sat 1409s)
+  alibi s2 step 11000 train 3.901 val 3.749 ppl 42.5 (1517s, trening-sat 1477s)
+  alibi s2 step 11500 train 3.822 val 3.729 ppl 41.6 (1586s, trening-sat 1544s)
+  alibi s2 step 11999 train 3.844 val 3.710 ppl 40.8 (1655s, trening-sat 1611s)
+  alibi s2 step 12000 train 3.795 val 3.710 ppl 40.8 (1657s, trening-sat 1611s)
+  alibi s2 step 12500 train 3.534 val 3.696 ppl 40.3 (1725s, trening-sat 1678s)
+  alibi s2 step 13000 train 3.674 val 3.688 ppl 40.0 (1794s, trening-sat 1745s)
+  alibi s2 step 13500 train 3.767 val 3.681 ppl 39.7 (1863s, trening-sat 1813s)
+  alibi s2 step 14000 train 3.658 val 3.676 ppl 39.5 (1932s, trening-sat 1880s)
+  alibi s2 step 14500 train 3.786 val 3.673 ppl 39.4 (2001s, trening-sat 1947s)
+EVAL alibi s2 L=512 val_ppl=40.61 test_ppl=40.80 last512=40.80
+EVAL alibi s2 L=1024 val_ppl=38.76 test_ppl=38.90 last512=36.67
+EVAL alibi s2 L=2048 val_ppl=37.82 test_ppl=37.93 last512=37.66
+EVAL alibi s2 L=4096 val_ppl=37.35 test_ppl=37.42 last512=37.00
+EVAL alibi s2 L=8192 val_ppl=37.14 test_ppl=37.04 last512=37.93

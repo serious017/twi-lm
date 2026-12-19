@@ -1,0 +1,5 @@
+  passkey L=1024: acc 0.00  log p/token -5.834
+  passkey L=2048: acc 0.00  log p/token -7.619
+  passkey L=4096: acc 0.00  log p/token -9.147
+  passkey L=8192: acc 0.00  log p/token -9.121
+  passkey L=16384: acc 0.00  log p/token -10.560

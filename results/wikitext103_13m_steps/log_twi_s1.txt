@@ -1,0 +1,31 @@
+twi s1: ne-embedding parametri 13,092,852
+  twi s1 step 0 train 10.882 val 10.892 ppl 53720.1 (9s)
+  twi s1 step 500 train 5.671 val 5.522 ppl 250.0 (192s)
+  twi s1 step 1000 train 5.010 val 4.927 ppl 138.0 (348s)
+  twi s1 step 1500 train 4.636 val 4.604 ppl 99.8 (504s)
+  twi s1 step 2000 train 4.253 val 4.432 ppl 84.1 (661s)
+  twi s1 step 2500 train 4.121 val 4.297 ppl 73.5 (816s)
+  twi s1 step 3000 train 3.956 val 4.222 ppl 68.2 (972s)
+  twi s1 step 3500 train 4.113 val 4.151 ppl 63.5 (1128s)
+  twi s1 step 4000 train 3.996 val 4.091 ppl 59.8 (1284s)
+  twi s1 step 4500 train 3.956 val 4.041 ppl 56.9 (1440s)
+  twi s1 step 5000 train 4.113 val 3.987 ppl 53.9 (1597s)
+  twi s1 step 5500 train 3.921 val 3.953 ppl 52.1 (1753s)
+  twi s1 step 6000 train 3.935 val 3.914 ppl 50.1 (1909s)
+  twi s1 step 6500 train 4.038 val 3.887 ppl 48.7 (2065s)
+  twi s1 step 7000 train 3.956 val 3.854 ppl 47.2 (2221s)
+  twi s1 step 7500 train 3.941 val 3.814 ppl 45.3 (2377s)
+  twi s1 step 8000 train 3.918 val 3.785 ppl 44.0 (2533s)
+  twi s1 step 8500 train 3.423 val 3.764 ppl 43.1 (2689s)
+  twi s1 step 9000 train 3.900 val 3.738 ppl 42.0 (2845s)
+  twi s1 step 9500 train 3.781 val 3.718 ppl 41.2 (3002s)
+  twi s1 step 10000 train 3.838 val 3.700 ppl 40.4 (3158s)
+  twi s1 step 10500 train 4.019 val 3.686 ppl 39.9 (3314s)
+  twi s1 step 11000 train 3.699 val 3.677 ppl 39.5 (3470s)
+  twi s1 step 11500 train 3.754 val 3.673 ppl 39.4 (3626s)
+  twi s1 step 11999 train 3.821 val 3.670 ppl 39.2 (3782s)
+EVAL twi s1 L=512 val_ppl=40.54 test_ppl=40.17 last512=40.17
+EVAL twi s1 L=1024 val_ppl=38.78 test_ppl=38.35 last512=36.24
+EVAL twi s1 L=2048 val_ppl=38.06 test_ppl=37.53 last512=37.61
+EVAL twi s1 L=4096 val_ppl=37.83 test_ppl=37.31 last512=37.34
+EVAL twi s1 L=8192 val_ppl=38.07 test_ppl=37.22 last512=39.05

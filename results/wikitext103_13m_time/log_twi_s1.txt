@@ -1,0 +1,36 @@
+twi s1: ne-embedding parametri 13,092,852
+W1212 21:23:18.261000 663159 twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/1] Not enough SMs to use max_autotune_gemm mode
+  twi s1 step 0 train 10.882 val 10.892 ppl 53724.6 (12s, trening-sat 0s)
+  twi s1 step 500 train 5.671 val 5.521 ppl 250.0 (88s, trening-sat 72s)
+  twi s1 step 1000 train 5.008 val 4.926 ppl 137.8 (163s, trening-sat 145s)
+  twi s1 step 1500 train 4.636 val 4.605 ppl 100.0 (239s, trening-sat 218s)
+  twi s1 step 2000 train 4.266 val 4.431 ppl 84.0 (314s, trening-sat 291s)
+  twi s1 step 2500 train 4.122 val 4.301 ppl 73.8 (390s, trening-sat 365s)
+  twi s1 step 3000 train 3.964 val 4.230 ppl 68.7 (465s, trening-sat 438s)
+  twi s1 step 3500 train 4.112 val 4.155 ppl 63.8 (541s, trening-sat 511s)
+  twi s1 step 4000 train 4.015 val 4.099 ppl 60.3 (616s, trening-sat 584s)
+  twi s1 step 4500 train 3.967 val 4.058 ppl 57.9 (692s, trening-sat 657s)
+  twi s1 step 5000 train 4.119 val 4.002 ppl 54.7 (768s, trening-sat 731s)
+  twi s1 step 5500 train 3.935 val 3.971 ppl 53.0 (843s, trening-sat 804s)
+  twi s1 step 6000 train 3.953 val 3.943 ppl 51.6 (919s, trening-sat 877s)
+  twi s1 step 6500 train 4.075 val 3.917 ppl 50.2 (994s, trening-sat 950s)
+  twi s1 step 7000 train 3.979 val 3.883 ppl 48.6 (1070s, trening-sat 1023s)
+  twi s1 step 7500 train 3.959 val 3.844 ppl 46.7 (1145s, trening-sat 1097s)
+  twi s1 step 8000 train 3.950 val 3.814 ppl 45.3 (1221s, trening-sat 1170s)
+  twi s1 step 8500 train 3.447 val 3.794 ppl 44.4 (1296s, trening-sat 1243s)
+  twi s1 step 9000 train 3.932 val 3.767 ppl 43.2 (1372s, trening-sat 1316s)
+  twi s1 step 9500 train 3.807 val 3.739 ppl 42.0 (1448s, trening-sat 1389s)
+  twi s1 step 10000 train 3.866 val 3.719 ppl 41.2 (1523s, trening-sat 1462s)
+  twi s1 step 10500 train 4.009 val 3.693 ppl 40.1 (1599s, trening-sat 1536s)
+  twi s1 step 11000 train 3.683 val 3.675 ppl 39.5 (1674s, trening-sat 1609s)
+  twi s1 step 11500 train 3.745 val 3.665 ppl 39.0 (1750s, trening-sat 1682s)
+  twi s1 step 11999 train 3.801 val 3.652 ppl 38.5 (1825s, trening-sat 1755s)
+  twi s1 step 12000 train 3.587 val 3.652 ppl 38.5 (1828s, trening-sat 1755s)
+  twi s1 step 12500 train 3.631 val 3.644 ppl 38.2 (1903s, trening-sat 1828s)
+  twi s1 step 13000 train 3.627 val 3.641 ppl 38.1 (1979s, trening-sat 1902s)
+  twi s1 step 13500 train 3.457 val 3.639 ppl 38.1 (2054s, trening-sat 1975s)
+EVAL twi s1 L=512 val_ppl=39.30 test_ppl=39.08 last512=39.08
+EVAL twi s1 L=1024 val_ppl=37.62 test_ppl=37.33 last512=35.25
+EVAL twi s1 L=2048 val_ppl=36.96 test_ppl=36.58 last512=36.57
+EVAL twi s1 L=4096 val_ppl=36.77 test_ppl=36.41 last512=36.07
+EVAL twi s1 L=8192 val_ppl=37.01 test_ppl=36.36 last512=37.65

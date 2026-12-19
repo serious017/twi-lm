@@ -1,0 +1,20 @@
+hybrid_alibi s2: ne-embedding parametri 13,145,088
+  hybrid_alibi s2 step 0 train 10.898 val 10.868 ppl 52484.5 (6s, trening-sat 0s)
+  hybrid_alibi s2 step 1000 train 5.674 val 5.416 ppl 225.0 (153s, trening-sat 0s)
+  hybrid_alibi s2 step 2000 train 5.121 val 5.003 ppl 148.8 (301s, trening-sat 0s)
+  hybrid_alibi s2 step 3000 train 4.971 val 4.766 ppl 117.4 (449s, trening-sat 0s)
+  hybrid_alibi s2 step 4000 train 4.648 val 4.644 ppl 103.9 (596s, trening-sat 0s)
+  hybrid_alibi s2 step 5000 train 4.450 val 4.546 ppl 94.3 (744s, trening-sat 0s)
+  hybrid_alibi s2 step 6000 train 4.628 val 4.477 ppl 88.0 (891s, trening-sat 0s)
+  hybrid_alibi s2 step 7000 train 4.624 val 4.401 ppl 81.5 (1039s, trening-sat 0s)
+  hybrid_alibi s2 step 8000 train 4.356 val 4.337 ppl 76.5 (1187s, trening-sat 0s)
+  hybrid_alibi s2 step 9000 train 4.426 val 4.285 ppl 72.6 (1335s, trening-sat 0s)
+  hybrid_alibi s2 step 10000 train 4.361 val 4.233 ppl 68.9 (1482s, trening-sat 0s)
+  hybrid_alibi s2 step 11000 train 4.500 val 4.196 ppl 66.4 (1630s, trening-sat 0s)
+  hybrid_alibi s2 step 12000 train 4.308 val 4.171 ppl 64.8 (1778s, trening-sat 0s)
+  hybrid_alibi s2 step 13000 train 4.159 val 4.161 ppl 64.1 (1925s, trening-sat 0s)
+  hybrid_alibi s2 step 13499 train 4.302 val 4.159 ppl 64.0 (2000s, trening-sat 0s)
+EVAL hybrid_alibi s2 L=512 val_ppl=64.18 test_ppl=69.79 last512=69.79
+EVAL hybrid_alibi s2 L=1024 val_ppl=62.11 test_ppl=67.53 last512=65.38
+EVAL hybrid_alibi s2 L=4096 val_ppl=60.67 test_ppl=65.99 last512=64.99
+EVAL hybrid_alibi s2 L=8192 val_ppl=60.53 test_ppl=65.80 last512=63.54

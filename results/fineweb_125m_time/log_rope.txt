@@ -1,0 +1,41 @@
+rope s1: ne-embedding parametri 100,898,304
+  rope s1 step 0 train 10.996 val 10.807 ppl 49388.5 (6s, trening-sat 0s)
+  rope s1 step 1000 train 5.512 val 5.505 ppl 246.0 (398s, trening-sat 385s)
+  rope s1 step 2000 train 5.161 val 5.031 ppl 153.1 (790s, trening-sat 773s)
+  rope s1 step 3000 train 4.904 val 4.804 ppl 122.0 (1182s, trening-sat 1161s)
+  rope s1 step 4000 train 4.724 val 4.667 ppl 106.4 (1576s, trening-sat 1549s)
+  rope s1 step 5000 train 4.688 val 4.572 ppl 96.7 (1968s, trening-sat 1937s)
+  rope s1 step 6000 train 4.743 val 4.491 ppl 89.2 (2360s, trening-sat 2325s)
+  rope s1 step 7000 train 4.363 val 4.420 ppl 83.1 (2755s, trening-sat 2714s)
+  rope s1 step 8000 train 4.237 val 4.367 ppl 78.8 (3147s, trening-sat 3102s)
+  rope s1 step 9000 train 4.449 val 4.326 ppl 75.7 (3539s, trening-sat 3490s)
+  rope s1 step 10000 train 4.391 val 4.285 ppl 72.6 (3933s, trening-sat 3878s)
+  rope s1 step 11000 train 4.145 val 4.235 ppl 69.1 (4325s, trening-sat 4266s)
+  rope s1 step 12000 train 4.427 val 4.210 ppl 67.3 (4717s, trening-sat 4654s)
+  rope s1 step 13000 train 4.338 val 4.187 ppl 65.8 (5112s, trening-sat 5042s)
+  rope s1 step 14000 train 4.209 val 4.148 ppl 63.3 (5503s, trening-sat 5430s)
+  rope s1 step 15000 train 4.132 val 4.119 ppl 61.5 (5893s, trening-sat 5816s)
+  rope s1 step 16000 train 4.193 val 4.091 ppl 59.8 (6286s, trening-sat 6203s)
+  rope s1 step 17000 train 4.080 val 4.062 ppl 58.1 (6676s, trening-sat 6589s)
+  rope s1 step 18000 train 4.115 val 4.033 ppl 56.4 (7067s, trening-sat 6976s)
+  rope s1 step 19000 train 3.996 val 4.000 ppl 54.6 (7460s, trening-sat 7362s)
+  rope s1 step 20000 train 4.161 val 3.972 ppl 53.1 (7850s, trening-sat 7749s)
+  rope s1 step 21000 train 3.964 val 3.942 ppl 51.5 (8240s, trening-sat 8135s)
+  rope s1 step 22000 train 3.965 val 3.909 ppl 49.8 (8633s, trening-sat 8522s)
+  rope s1 step 23000 train 4.008 val 3.886 ppl 48.7 (9023s, trening-sat 8908s)
+  rope s1 step 24000 train 3.963 val 3.856 ppl 47.3 (9414s, trening-sat 9295s)
+  rope s1 step 25000 train 3.921 val 3.829 ppl 46.0 (9806s, trening-sat 9681s)
+  rope s1 step 26000 train 3.862 val 3.807 ppl 45.0 (10197s, trening-sat 10068s)
+  rope s1 step 27000 train 3.841 val 3.791 ppl 44.3 (10587s, trening-sat 10454s)
+  rope s1 step 28000 train 3.884 val 3.774 ppl 43.6 (10980s, trening-sat 10840s)
+  rope s1 step 29000 train 3.876 val 3.760 ppl 42.9 (11370s, trening-sat 11227s)
+  rope s1 step 30000 train 3.653 val 3.750 ppl 42.5 (11760s, trening-sat 11613s)
+  rope s1 step 31000 train 3.565 val 3.745 ppl 42.3 (12153s, trening-sat 11999s)
+  rope s1 step 32000 train 3.756 val 3.742 ppl 42.2 (12542s, trening-sat 12384s)
+EVAL rope s1 L=512 val_ppl=42.40 test_ppl=45.84 last512=45.84
+EVAL rope s1 L=1024 val_ppl=50.85 test_ppl=54.99 last512=66.07
+EVAL rope s1 L=4096 val_ppl=228.73 test_ppl=244.45 last512=970.23
+EVAL rope s1 L=8192 val_ppl=538.23 test_ppl=566.38 last512=1451.69
+EVAL_YARN rope s1 L=1024 test_ppl=44.40
+EVAL_YARN rope s1 L=4096 test_ppl=47.52
+EVAL_YARN rope s1 L=8192 test_ppl=51.31

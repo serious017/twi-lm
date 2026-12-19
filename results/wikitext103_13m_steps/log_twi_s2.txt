@@ -1,0 +1,34 @@
+twi s2: ne-embedding parametri 13,092,852
+  twi s2 step 0 train 10.913 val 10.878 ppl 52995.7 (8s)
+  twi s2 step 500 train 5.489 val 5.542 ppl 255.2 (105s)
+  twi s2 step 1000 train 4.883 val 4.900 ppl 134.3 (202s)
+  twi s2 step 1500 train 4.674 val 4.618 ppl 101.3 (298s)
+  twi s2 step 2000 train 4.441 val 4.445 ppl 85.2 (395s)
+  twi s2 step 2500 train 4.302 val 4.323 ppl 75.4 (491s)
+  twi s2 step 3000 train 4.374 val 4.238 ppl 69.3 (588s)
+  twi s2 step 3500 train 4.288 val 4.166 ppl 64.4 (684s)
+  twi s2 step 4000 train 4.041 val 4.112 ppl 61.1 (781s)
+  twi s2 step 4500 train 4.160 val 4.049 ppl 57.3 (877s)
+  twi s2 step 5000 train 3.723 val 4.011 ppl 55.2 (974s)
+  twi s2 step 5500 train 4.234 val 3.972 ppl 53.1 (1071s)
+  twi s2 step 6000 train 3.795 val 3.916 ppl 50.2 (1167s)
+  twi s2 step 6500 train 4.087 val 3.892 ppl 49.0 (1264s)
+  twi s2 step 7000 train 3.986 val 3.858 ppl 47.4 (1360s)
+  twi s2 step 7500 train 3.877 val 3.824 ppl 45.8 (1457s)
+  twi s2 step 8000 train 3.847 val 3.791 ppl 44.3 (1553s)
+  twi s2 step 8500 train 4.007 val 3.757 ppl 42.8 (1650s)
+  twi s2 step 9000 train 3.820 val 3.737 ppl 42.0 (1747s)
+  twi s2 step 9500 train 3.671 val 3.715 ppl 41.0 (1843s)
+  twi s2 step 10000 train 3.729 val 3.702 ppl 40.5 (1940s)
+  twi s2 step 10500 train 3.836 val 3.689 ppl 40.0 (2037s)
+  twi s2 step 11000 train 3.821 val 3.679 ppl 39.6 (2133s)
+  twi s2 step 11500 train 3.772 val 3.675 ppl 39.5 (2230s)
+  twi s2 step 11999 train 3.820 val 3.672 ppl 39.3 (2326s)
+EVAL twi s2 L=512 val_ppl=40.61 test_ppl=40.47 last512=40.47
+./twi-env/lib/python3.10/site-packages/torch/_inductor/compile_fx.py:194: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+W1212 19:11:40.144000 576760 twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/2] Not enough SMs to use max_autotune_gemm mode
+EVAL twi s2 L=1024 val_ppl=38.85 test_ppl=38.63 last512=36.58
+EVAL twi s2 L=2048 val_ppl=38.14 test_ppl=37.88 last512=37.97
+EVAL twi s2 L=4096 val_ppl=37.85 test_ppl=37.55 last512=37.58
+EVAL twi s2 L=8192 val_ppl=37.92 test_ppl=37.30 last512=38.80

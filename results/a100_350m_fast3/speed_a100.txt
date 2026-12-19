@@ -1,0 +1,3 @@
+('alibi', False) 18.51 ms/blok  odnos 1.0000
+('twi', False) 20.03 ms/blok  odnos 1.0819
+('twi', True) 20.02 ms/blok  odnos 1.0816

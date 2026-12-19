@@ -1,0 +1,31 @@
+alibi s1: ne-embedding parametri 13,092,096
+  alibi s1 step 0 train 10.893 val 10.833 ppl 50677.6 (2s)
+  alibi s1 step 500 train 5.672 val 5.531 ppl 252.5 (78s)
+  alibi s1 step 1000 train 5.114 val 4.992 ppl 147.2 (153s)
+  alibi s1 step 1500 train 4.778 val 4.733 ppl 113.6 (228s)
+  alibi s1 step 2000 train 4.381 val 4.540 ppl 93.7 (304s)
+  alibi s1 step 2500 train 4.206 val 4.392 ppl 80.8 (379s)
+  alibi s1 step 3000 train 4.048 val 4.304 ppl 74.0 (455s)
+  alibi s1 step 3500 train 4.180 val 4.224 ppl 68.3 (530s)
+  alibi s1 step 4000 train 4.111 val 4.164 ppl 64.3 (605s)
+  alibi s1 step 4500 train 4.016 val 4.110 ppl 61.0 (681s)
+  alibi s1 step 5000 train 4.204 val 4.060 ppl 58.0 (756s)
+  alibi s1 step 5500 train 3.990 val 4.016 ppl 55.5 (831s)
+  alibi s1 step 6000 train 3.995 val 3.983 ppl 53.7 (907s)
+  alibi s1 step 6500 train 4.105 val 3.952 ppl 52.1 (982s)
+  alibi s1 step 7000 train 4.009 val 3.918 ppl 50.3 (1057s)
+  alibi s1 step 7500 train 4.021 val 3.876 ppl 48.2 (1133s)
+  alibi s1 step 8000 train 3.995 val 3.847 ppl 46.9 (1208s)
+  alibi s1 step 8500 train 3.485 val 3.828 ppl 46.0 (1283s)
+  alibi s1 step 9000 train 3.966 val 3.798 ppl 44.6 (1359s)
+  alibi s1 step 9500 train 3.840 val 3.775 ppl 43.6 (1434s)
+  alibi s1 step 10000 train 3.897 val 3.758 ppl 42.9 (1509s)
+  alibi s1 step 10500 train 4.100 val 3.743 ppl 42.2 (1585s)
+  alibi s1 step 11000 train 3.766 val 3.734 ppl 41.8 (1660s)
+  alibi s1 step 11500 train 3.812 val 3.730 ppl 41.7 (1735s)
+  alibi s1 step 11999 train 3.888 val 3.727 ppl 41.5 (1810s)
+EVAL alibi s1 L=512 val_ppl=42.86 test_ppl=42.69 last512=42.69
+EVAL alibi s1 L=1024 val_ppl=40.87 test_ppl=40.61 last512=38.31
+EVAL alibi s1 L=2048 val_ppl=39.77 test_ppl=39.50 last512=39.24
+EVAL alibi s1 L=4096 val_ppl=39.23 test_ppl=38.93 last512=38.62
+EVAL alibi s1 L=8192 val_ppl=38.97 test_ppl=38.50 last512=39.54

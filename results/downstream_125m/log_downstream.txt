@@ -1,0 +1,54 @@
+twi lambada: {'acc': 0.11430234814671066, 'ppl': 660.7720908544496, 'n': 5153}
+twi hellaswag: {'acc': 0.26707827126070505, 'acc_norm': 0.27394941246763593, 'n': 10042}
+twi piqa: {'acc': 0.5663764961915125, 'acc_norm': 0.559847660500544, 'n': 1838}
+twi arc_easy: {'acc': 0.4276094276094276, 'acc_norm': 0.3779461279461279, 'n': 2376}
+  passkey L=1024: acc 0.00  log p/token -5.845
+  passkey L=2048: acc 0.00  log p/token -6.755
+  passkey L=4096: acc 0.00  log p/token -8.071
+  passkey L=8192: acc 0.00  log p/token -9.216
+  passkey L=16384: acc 0.00  log p/token -10.165
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "./lm/evaluate.py", line 207, in <module>
+    main()
+  File "./lm/evaluate.py", line 196, in main
+    res["passkey"] = task_passkey(model, dev, a.passkey_L)
+  File "./twi-env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "./lm/evaluate.py", line 152, in task_passkey
+    (lp, ok), = cont_logprobs(model, [(ctx, ans)], dev, bs=1)
+  File "./twi-env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "./lm/evaluate.py", line 50, in cont_logprobs
+    logits = model(x.to(dev)).float()
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 6.13 GiB. GPU 0 has a total capacity of 7.66 GiB of which 3.52 GiB is free. Including non-PyTorch memory, this process has 4.14 GiB memory in use. Of the allocated memory 3.80 GiB is allocated by PyTorch, and 150.56 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+alibi lambada: {'acc': 0.1005239666213856, 'ppl': 827.2101807738778, 'n': 5153}
+alibi hellaswag: {'acc': 0.26757618004381595, 'acc_norm': 0.26946823341963755, 'n': 10042}
+alibi piqa: {'acc': 0.5750816104461371, 'acc_norm': 0.5603917301414582, 'n': 1838}
+alibi arc_easy: {'acc': 0.4166666666666667, 'acc_norm': 0.3720538720538721, 'n': 2376}
+  passkey L=1024: acc 0.00  log p/token -6.937
+  passkey L=2048: acc 0.00  log p/token -9.739
+  passkey L=4096: acc 0.00  log p/token -11.018
+  passkey L=8192: acc 0.00  log p/token -10.758
+  passkey L=16384: acc 0.00  log p/token -11.710
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "./lm/evaluate.py", line 207, in <module>
+    main()
+  File "./lm/evaluate.py", line 196, in main
+    res["passkey"] = task_passkey(model, dev, a.passkey_L)
+  File "./twi-env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "./lm/evaluate.py", line 152, in task_passkey
+    (lp, ok), = cont_logprobs(model, [(ctx, ans)], dev, bs=1)
+  File "./twi-env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "./lm/evaluate.py", line 50, in cont_logprobs
+    logits = model(x.to(dev)).float()
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 6.13 GiB. GPU 0 has a total capacity of 7.66 GiB of which 3.50 GiB is free. Including non-PyTorch memory, this process has 4.16 GiB memory in use. Of the allocated memory 3.85 GiB is allocated by PyTorch, and 116.79 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

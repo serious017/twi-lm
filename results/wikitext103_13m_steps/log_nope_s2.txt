@@ -1,0 +1,32 @@
+nope s2: ne-embedding parametri 13,092,096
+W1212 20:09:34.162000 623146 twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/0] Not enough SMs to use max_autotune_gemm mode
+  nope s2 step 0 train 10.887 val 10.848 ppl 51447.9 (5s)
+  nope s2 step 500 train 5.864 val 5.907 ppl 367.6 (72s)
+  nope s2 step 1000 train 5.467 val 5.484 ppl 240.9 (138s)
+  nope s2 step 1500 train 5.256 val 5.189 ppl 179.4 (204s)
+  nope s2 step 2000 train 5.011 val 4.985 ppl 146.2 (270s)
+  nope s2 step 2500 train 4.801 val 4.810 ppl 122.7 (336s)
+  nope s2 step 3000 train 4.886 val 4.699 ppl 109.8 (402s)
+  nope s2 step 3500 train 4.682 val 4.564 ppl 96.0 (468s)
+  nope s2 step 4000 train 4.388 val 4.465 ppl 86.9 (535s)
+  nope s2 step 4500 train 4.485 val 4.380 ppl 79.8 (601s)
+  nope s2 step 5000 train 4.035 val 4.319 ppl 75.1 (667s)
+  nope s2 step 5500 train 4.543 val 4.267 ppl 71.3 (733s)
+  nope s2 step 6000 train 4.059 val 4.192 ppl 66.1 (799s)
+  nope s2 step 6500 train 4.353 val 4.163 ppl 64.3 (865s)
+  nope s2 step 7000 train 4.241 val 4.121 ppl 61.6 (931s)
+  nope s2 step 7500 train 4.137 val 4.084 ppl 59.4 (998s)
+  nope s2 step 8000 train 4.117 val 4.038 ppl 56.7 (1064s)
+  nope s2 step 8500 train 4.260 val 4.006 ppl 54.9 (1130s)
+  nope s2 step 9000 train 4.087 val 3.980 ppl 53.5 (1196s)
+  nope s2 step 9500 train 3.942 val 3.957 ppl 52.3 (1262s)
+  nope s2 step 10000 train 3.982 val 3.940 ppl 51.4 (1328s)
+  nope s2 step 10500 train 4.088 val 3.923 ppl 50.6 (1394s)
+  nope s2 step 11000 train 4.064 val 3.912 ppl 50.0 (1461s)
+  nope s2 step 11500 train 4.026 val 3.908 ppl 49.8 (1527s)
+  nope s2 step 11999 train 4.090 val 3.905 ppl 49.6 (1593s)
+EVAL nope s2 L=512 val_ppl=51.34 test_ppl=51.09 last512=51.09
+EVAL nope s2 L=1024 val_ppl=74.78 test_ppl=74.31 last512=107.30
+EVAL nope s2 L=2048 val_ppl=243.49 test_ppl=240.05 last512=1031.56
+EVAL nope s2 L=4096 val_ppl=602.09 test_ppl=569.42 last512=1583.01
+EVAL nope s2 L=8192 val_ppl=1103.73 test_ppl=1088.72 last512=2242.81

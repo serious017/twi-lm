@@ -1,0 +1,21 @@
+twi s1: ne-embedding parametri 13,092,852
+  twi s1 step 0 train 10.932 val 10.917 ppl 55100.9 (7s, trening-sat 0s)
+  twi s1 step 1000 train 5.456 val 5.440 ppl 230.4 (154s, trening-sat 0s)
+  twi s1 step 2000 train 5.082 val 4.970 ppl 144.0 (301s, trening-sat 0s)
+  twi s1 step 3000 train 4.837 val 4.749 ppl 115.5 (448s, trening-sat 0s)
+  twi s1 step 4000 train 4.691 val 4.628 ppl 102.4 (595s, trening-sat 0s)
+  twi s1 step 5000 train 4.659 val 4.532 ppl 92.9 (742s, trening-sat 0s)
+  twi s1 step 6000 train 4.700 val 4.459 ppl 86.4 (890s, trening-sat 0s)
+  twi s1 step 7000 train 4.336 val 4.391 ppl 80.7 (1037s, trening-sat 0s)
+  twi s1 step 8000 train 4.190 val 4.326 ppl 75.6 (1184s, trening-sat 0s)
+  twi s1 step 9000 train 4.393 val 4.272 ppl 71.6 (1332s, trening-sat 0s)
+  twi s1 step 10000 train 4.318 val 4.225 ppl 68.4 (1479s, trening-sat 0s)
+  twi s1 step 11000 train 4.099 val 4.181 ppl 65.4 (1626s, trening-sat 0s)
+  twi s1 step 12000 train 4.381 val 4.160 ppl 64.0 (1773s, trening-sat 0s)
+  twi s1 step 13000 train 4.316 val 4.150 ppl 63.4 (1920s, trening-sat 0s)
+  twi s1 step 13499 train 4.392 val 4.148 ppl 63.3 (1995s, trening-sat 0s)
+EVAL twi s1 L=512 val_ppl=63.55 test_ppl=69.13 last512=69.13
+W1218 19:17:21.512000 555535 torch/_inductor/utils.py:1137] [0/2] Not enough SMs to use max_autotune_gemm mode
+EVAL twi s1 L=1024 val_ppl=61.14 test_ppl=66.39 last512=63.82
+EVAL twi s1 L=4096 val_ppl=60.60 test_ppl=65.73 last512=65.33
+EVAL twi s1 L=8192 val_ppl=61.10 test_ppl=66.09 last512=64.36

@@ -1,0 +1,37 @@
+kerple s1: ne-embedding parametri 13,092,168
+W1215 23:44:23.755000 2852090 twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/0] Not enough SMs to use max_autotune_gemm mode
+  kerple s1 step 0 train 10.847 val 10.785 ppl 48278.8 (6s, trening-sat 0s)
+  kerple s1 step 500 train 6.184 val 6.023 ppl 412.8 (76s, trening-sat 67s)
+  kerple s1 step 1000 train 5.533 val 5.527 ppl 251.3 (145s, trening-sat 135s)
+  kerple s1 step 1500 train 5.398 val 5.271 ppl 194.6 (215s, trening-sat 203s)
+  kerple s1 step 2000 train 5.222 val 5.114 ppl 166.3 (285s, trening-sat 272s)
+  kerple s1 step 2500 train 5.194 val 4.978 ppl 145.3 (355s, trening-sat 340s)
+  kerple s1 step 3000 train 4.971 val 4.859 ppl 128.9 (425s, trening-sat 408s)
+  kerple s1 step 3500 train 4.798 val 4.780 ppl 119.1 (495s, trening-sat 476s)
+  kerple s1 step 4000 train 4.766 val 4.714 ppl 111.5 (565s, trening-sat 544s)
+  kerple s1 step 4500 train 4.653 val 4.666 ppl 106.3 (634s, trening-sat 613s)
+  kerple s1 step 5000 train 4.736 val 4.618 ppl 101.3 (704s, trening-sat 681s)
+  kerple s1 step 5500 train 4.576 val 4.568 ppl 96.3 (774s, trening-sat 749s)
+  kerple s1 step 6000 train 4.777 val 4.532 ppl 93.0 (844s, trening-sat 817s)
+  kerple s1 step 6500 train 4.555 val 4.492 ppl 89.3 (914s, trening-sat 885s)
+  kerple s1 step 7000 train 4.400 val 4.459 ppl 86.4 (984s, trening-sat 954s)
+  kerple s1 step 7500 train 4.188 val 4.419 ppl 83.0 (1053s, trening-sat 1022s)
+  kerple s1 step 8000 train 4.258 val 4.400 ppl 81.4 (1123s, trening-sat 1090s)
+  kerple s1 step 8500 train 4.548 val 4.365 ppl 78.6 (1193s, trening-sat 1158s)
+  kerple s1 step 9000 train 4.465 val 4.347 ppl 77.3 (1263s, trening-sat 1226s)
+  kerple s1 step 9500 train 4.349 val 4.316 ppl 74.9 (1333s, trening-sat 1295s)
+  kerple s1 step 10000 train 4.388 val 4.297 ppl 73.4 (1403s, trening-sat 1363s)
+  kerple s1 step 10500 train 4.305 val 4.265 ppl 71.2 (1473s, trening-sat 1431s)
+  kerple s1 step 11000 train 4.166 val 4.240 ppl 69.4 (1542s, trening-sat 1499s)
+  kerple s1 step 11500 train 4.277 val 4.223 ppl 68.3 (1612s, trening-sat 1567s)
+  kerple s1 step 12000 train 4.422 val 4.207 ppl 67.1 (1682s, trening-sat 1636s)
+  kerple s1 step 12500 train 4.245 val 4.194 ppl 66.3 (1752s, trening-sat 1704s)
+  kerple s1 step 13000 train 4.327 val 4.184 ppl 65.6 (1822s, trening-sat 1772s)
+  kerple s1 step 13500 train 4.546 val 4.178 ppl 65.3 (1892s, trening-sat 1840s)
+  kerple s1 step 14000 train 4.216 val 4.175 ppl 65.0 (1961s, trening-sat 1908s)
+  kerple s1 step 14500 train 4.087 val 4.172 ppl 64.9 (2031s, trening-sat 1977s)
+EVAL kerple s1 L=512 val_ppl=64.92 test_ppl=70.71 last512=70.71
+EVAL kerple s1 L=1024 val_ppl=62.12 test_ppl=67.56 last512=64.62
+EVAL kerple s1 L=2048 val_ppl=60.65 test_ppl=65.92 last512=64.21
+EVAL kerple s1 L=4096 val_ppl=60.02 test_ppl=65.12 last512=63.71
+EVAL kerple s1 L=8192 val_ppl=59.94 test_ppl=64.90 last512=62.63

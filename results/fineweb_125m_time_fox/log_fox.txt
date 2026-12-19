@@ -1,0 +1,37 @@
+fox s1: ne-embedding parametri 100,419,216
+./twi-env/lib/python3.10/site-packages/torch/_inductor/compile_fx.py:194: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+W1218 11:17:47.379000 348332 ./twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/0] Not enough SMs to use max_autotune_gemm mode
+  fox s1 step 0 train 10.959 val 10.783 ppl 48207.6 (16s, trening-sat 0s)
+  fox s1 step 1000 train 5.345 val 5.364 ppl 213.6 (457s, trening-sat 433s)
+  fox s1 step 2000 train 5.057 val 4.937 ppl 139.4 (899s, trening-sat 869s)
+  fox s1 step 3000 train 4.830 val 4.733 ppl 113.6 (1342s, trening-sat 1306s)
+  fox s1 step 4000 train 4.677 val 4.624 ppl 101.9 (1783s, trening-sat 1743s)
+  fox s1 step 5000 train 4.650 val 4.544 ppl 94.1 (2225s, trening-sat 2180s)
+  fox s1 step 6000 train 4.713 val 4.472 ppl 87.5 (2669s, trening-sat 2616s)
+  fox s1 step 7000 train 4.344 val 4.415 ppl 82.7 (3110s, trening-sat 3053s)
+  fox s1 step 8000 train 4.220 val 4.354 ppl 77.8 (3551s, trening-sat 3490s)
+  fox s1 step 9000 train 4.436 val 4.324 ppl 75.5 (3995s, trening-sat 3926s)
+  fox s1 step 10000 train 4.376 val 4.275 ppl 71.9 (4437s, trening-sat 4363s)
+  fox s1 step 11000 train 4.141 val 4.222 ppl 68.2 (4881s, trening-sat 4800s)
+  fox s1 step 12000 train 4.422 val 4.192 ppl 66.2 (5322s, trening-sat 5236s)
+  fox s1 step 13000 train 4.325 val 4.168 ppl 64.6 (5763s, trening-sat 5673s)
+  fox s1 step 14000 train 4.198 val 4.128 ppl 62.0 (6207s, trening-sat 6110s)
+  fox s1 step 15000 train 4.113 val 4.091 ppl 59.8 (6649s, trening-sat 6547s)
+  fox s1 step 16000 train 4.190 val 4.058 ppl 57.9 (7090s, trening-sat 6983s)
+  fox s1 step 17000 train 4.057 val 4.023 ppl 55.9 (7534s, trening-sat 7420s)
+  fox s1 step 18000 train 4.051 val 3.989 ppl 54.0 (7975s, trening-sat 7857s)
+  fox s1 step 19000 train 3.951 val 3.950 ppl 51.9 (8417s, trening-sat 8293s)
+  fox s1 step 20000 train 4.108 val 3.920 ppl 50.4 (8861s, trening-sat 8730s)
+  fox s1 step 21000 train 3.902 val 3.892 ppl 49.0 (9302s, trening-sat 9167s)
+  fox s1 step 22000 train 3.918 val 3.858 ppl 47.4 (9746s, trening-sat 9604s)
+  fox s1 step 23000 train 3.952 val 3.839 ppl 46.5 (10187s, trening-sat 10040s)
+  fox s1 step 24000 train 3.938 val 3.817 ppl 45.5 (10629s, trening-sat 10477s)
+  fox s1 step 25000 train 3.880 val 3.797 ppl 44.6 (11073s, trening-sat 10914s)
+  fox s1 step 26000 train 3.839 val 3.785 ppl 44.0 (11514s, trening-sat 11350s)
+  fox s1 step 27000 train 3.859 val 3.777 ppl 43.7 (11955s, trening-sat 11787s)
+  fox s1 step 28000 train 3.886 val 3.774 ppl 43.5 (12399s, trening-sat 12224s)
+EVAL fox s1 L=512 val_ppl=43.67 test_ppl=47.26 last512=47.26
+EVAL fox s1 L=1024 val_ppl=41.67 test_ppl=45.01 last512=42.91
+EVAL fox s1 L=4096 val_ppl=40.08 test_ppl=43.28 last512=42.27
+EVAL fox s1 L=8192 val_ppl=39.84 test_ppl=42.99 last512=41.34

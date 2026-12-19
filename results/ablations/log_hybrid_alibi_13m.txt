@@ -1,0 +1,21 @@
+hybrid_alibi s1: ne-embedding parametri 13,145,088
+  hybrid_alibi s1 step 0 train 10.892 val 10.873 ppl 52747.4 (6s, trening-sat 0s)
+  hybrid_alibi s1 step 1000 train 5.405 val 5.409 ppl 223.5 (153s, trening-sat 0s)
+  hybrid_alibi s1 step 2000 train 5.105 val 4.980 ppl 145.5 (301s, trening-sat 0s)
+  hybrid_alibi s1 step 3000 train 4.865 val 4.754 ppl 116.0 (449s, trening-sat 0s)
+  hybrid_alibi s1 step 4000 train 4.697 val 4.638 ppl 103.4 (597s, trening-sat 0s)
+  hybrid_alibi s1 step 5000 train 4.671 val 4.548 ppl 94.5 (744s, trening-sat 0s)
+  hybrid_alibi s1 step 6000 train 4.722 val 4.476 ppl 87.9 (892s, trening-sat 0s)
+  hybrid_alibi s1 step 7000 train 4.339 val 4.409 ppl 82.2 (1043s, trening-sat 0s)
+  hybrid_alibi s1 step 8000 train 4.197 val 4.341 ppl 76.8 (1194s, trening-sat 0s)
+  hybrid_alibi s1 step 9000 train 4.412 val 4.292 ppl 73.1 (1462s, trening-sat 0s)
+  hybrid_alibi s1 step 10000 train 4.324 val 4.238 ppl 69.3 (1714s, trening-sat 0s)
+  hybrid_alibi s1 step 11000 train 4.116 val 4.197 ppl 66.5 (1863s, trening-sat 0s)
+  hybrid_alibi s1 step 12000 train 4.383 val 4.174 ppl 65.0 (2011s, trening-sat 0s)
+  hybrid_alibi s1 step 13000 train 4.321 val 4.164 ppl 64.3 (2159s, trening-sat 0s)
+  hybrid_alibi s1 step 13499 train 4.416 val 4.162 ppl 64.2 (2234s, trening-sat 0s)
+EVAL hybrid_alibi s1 L=512 val_ppl=64.59 test_ppl=70.30 last512=70.30
+W1218 21:14:37.745000 611883 torch/_inductor/utils.py:1137] [0/2] Not enough SMs to use max_autotune_gemm mode
+EVAL hybrid_alibi s1 L=1024 val_ppl=62.16 test_ppl=67.55 last512=65.00
+EVAL hybrid_alibi s1 L=4096 val_ppl=60.41 test_ppl=65.67 last512=64.55
+EVAL hybrid_alibi s1 L=8192 val_ppl=60.24 test_ppl=65.44 last512=63.25

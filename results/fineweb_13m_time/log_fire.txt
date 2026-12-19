@@ -1,0 +1,34 @@
+fire s1: ne-embedding parametri 13,093,680
+./twi-env/lib/python3.10/site-packages/torch/_inductor/compile_fx.py:194: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+W1216 00:22:44.973000 2870594 twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/0] Not enough SMs to use max_autotune_gemm mode
+  fire s1 step 0 train 10.905 val 10.861 ppl 52086.2 (14s, trening-sat 0s)
+  fire s1 step 500 train 6.368 val 6.194 ppl 490.0 (100s, trening-sat 82s)
+  fire s1 step 1000 train 5.584 val 5.596 ppl 269.4 (186s, trening-sat 165s)
+  fire s1 step 1500 train 5.427 val 5.313 ppl 202.9 (271s, trening-sat 248s)
+  fire s1 step 2000 train 5.233 val 5.131 ppl 169.2 (357s, trening-sat 331s)
+  fire s1 step 2500 train 5.188 val 4.960 ppl 142.6 (443s, trening-sat 415s)
+  fire s1 step 3000 train 4.932 val 4.823 ppl 124.3 (529s, trening-sat 498s)
+  fire s1 step 3500 train 4.761 val 4.746 ppl 115.2 (614s, trening-sat 581s)
+  fire s1 step 4000 train 4.730 val 4.680 ppl 107.7 (700s, trening-sat 664s)
+  fire s1 step 4500 train 4.625 val 4.624 ppl 101.9 (786s, trening-sat 748s)
+  fire s1 step 5000 train 4.686 val 4.571 ppl 96.6 (872s, trening-sat 831s)
+  fire s1 step 5500 train 4.534 val 4.525 ppl 92.3 (957s, trening-sat 914s)
+  fire s1 step 6000 train 4.731 val 4.483 ppl 88.5 (1043s, trening-sat 997s)
+  fire s1 step 6500 train 4.488 val 4.441 ppl 84.9 (1129s, trening-sat 1081s)
+  fire s1 step 7000 train 4.349 val 4.404 ppl 81.8 (1214s, trening-sat 1164s)
+  fire s1 step 7500 train 4.146 val 4.368 ppl 78.9 (1300s, trening-sat 1247s)
+  fire s1 step 8000 train 4.199 val 4.338 ppl 76.6 (1386s, trening-sat 1330s)
+  fire s1 step 8500 train 4.496 val 4.308 ppl 74.3 (1471s, trening-sat 1414s)
+  fire s1 step 9000 train 4.404 val 4.286 ppl 72.7 (1557s, trening-sat 1497s)
+  fire s1 step 9500 train 4.302 val 4.261 ppl 70.9 (1643s, trening-sat 1580s)
+  fire s1 step 10000 train 4.347 val 4.246 ppl 69.8 (1729s, trening-sat 1663s)
+  fire s1 step 10500 train 4.279 val 4.229 ppl 68.7 (1814s, trening-sat 1746s)
+  fire s1 step 11000 train 4.139 val 4.220 ppl 68.1 (1900s, trening-sat 1830s)
+  fire s1 step 11500 train 4.259 val 4.216 ppl 67.7 (1986s, trening-sat 1913s)
+  fire s1 step 12000 train 4.435 val 4.213 ppl 67.6 (2071s, trening-sat 1996s)
+EVAL fire s1 L=512 val_ppl=67.88 test_ppl=73.65 last512=73.65
+EVAL fire s1 L=1024 val_ppl=65.30 test_ppl=70.76 last512=68.04
+EVAL fire s1 L=2048 val_ppl=66.07 test_ppl=71.57 last512=74.00
+EVAL fire s1 L=4096 val_ppl=71.46 test_ppl=77.24 last512=87.75
+EVAL fire s1 L=8192 val_ppl=82.43 test_ppl=88.93 last512=109.55

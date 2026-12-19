@@ -1,0 +1,20 @@
+twi s2: ne-embedding parametri 13,092,852
+  twi s2 step 0 train 10.913 val 10.884 ppl 53309.4 (6s, trening-sat 0s)
+  twi s2 step 1000 train 5.703 val 5.448 ppl 232.3 (153s, trening-sat 0s)
+  twi s2 step 2000 train 5.108 val 5.001 ppl 148.6 (300s, trening-sat 0s)
+  twi s2 step 3000 train 4.988 val 4.764 ppl 117.2 (447s, trening-sat 0s)
+  twi s2 step 4000 train 4.663 val 4.645 ppl 104.0 (594s, trening-sat 0s)
+  twi s2 step 5000 train 4.442 val 4.551 ppl 94.7 (740s, trening-sat 0s)
+  twi s2 step 6000 train 4.637 val 4.473 ppl 87.6 (887s, trening-sat 0s)
+  twi s2 step 7000 train 4.626 val 4.396 ppl 81.1 (1034s, trening-sat 0s)
+  twi s2 step 8000 train 4.344 val 4.331 ppl 76.0 (1180s, trening-sat 0s)
+  twi s2 step 9000 train 4.451 val 4.278 ppl 72.1 (1327s, trening-sat 0s)
+  twi s2 step 10000 train 4.362 val 4.228 ppl 68.6 (1474s, trening-sat 0s)
+  twi s2 step 11000 train 4.503 val 4.189 ppl 66.0 (1620s, trening-sat 0s)
+  twi s2 step 12000 train 4.302 val 4.165 ppl 64.4 (1767s, trening-sat 0s)
+  twi s2 step 13000 train 4.170 val 4.155 ppl 63.8 (1913s, trening-sat 0s)
+  twi s2 step 13499 train 4.296 val 4.153 ppl 63.6 (1987s, trening-sat 0s)
+EVAL twi s2 L=512 val_ppl=63.81 test_ppl=69.44 last512=69.44
+EVAL twi s2 L=1024 val_ppl=61.35 test_ppl=66.66 last512=63.99
+EVAL twi s2 L=4096 val_ppl=65.33 test_ppl=71.10 last512=77.52
+EVAL twi s2 L=8192 val_ppl=71.68 test_ppl=77.84 last512=89.44

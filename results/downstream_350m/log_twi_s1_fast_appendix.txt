@@ -1,0 +1,26 @@
+twi lambada: {'acc': 0.2352027944886474, 'ppl': 57.39641770028278, 'n': 5153}
+twi hellaswag: {'acc': 0.295857398924517, 'acc_norm': 0.32194781915952997, 'n': 10042}
+twi piqa: {'acc': 0.6343852013057671, 'acc_norm': 0.6224156692056583, 'n': 1838}
+twi arc_easy: {'acc': 0.5185185185185185, 'acc_norm': 0.4713804713804714, 'n': 2376}
+  passkey L=1024: acc 0.05  log p/token -3.794
+  passkey L=2048: acc 0.05  log p/token -5.599
+  passkey L=4096: acc 0.00  log p/token -7.171
+  passkey L=8192: acc 0.00  log p/token -7.677
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "./lm/evaluate.py", line 207, in <module>
+    main()
+  File "./lm/evaluate.py", line 196, in main
+    res["passkey"] = task_passkey(model, dev, a.passkey_L)
+  File "./twi-env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "./lm/evaluate.py", line 152, in task_passkey
+    (lp, ok), = cont_logprobs(model, [(ctx, ans)], dev, bs=1)
+  File "./twi-env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "./lm/evaluate.py", line 50, in cont_logprobs
+    logits = model(x.to(dev)).float()
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.07 GiB. GPU 0 has a total capacity of 7.66 GiB of which 2.65 GiB is free. Including non-PyTorch memory, this process has 5.00 GiB memory in use. Of the allocated memory 3.62 GiB is allocated by PyTorch, and 1.19 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

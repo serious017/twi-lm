@@ -1,0 +1,17 @@
+alibi s1: ne-embedding parametri 30,950,400
+  alibi s1 step 0 train 10.936 val 10.879 ppl 53057.7 (4s, trening-sat 0s)
+  alibi s1 step 1000 train 5.451 val 5.456 ppl 234.3 (195s, trening-sat 0s)
+  alibi s1 step 2000 train 5.114 val 4.995 ppl 147.6 (385s, trening-sat 0s)
+  alibi s1 step 3000 train 4.818 val 4.721 ppl 112.2 (576s, trening-sat 0s)
+  alibi s1 step 4000 train 4.617 val 4.574 ppl 97.0 (767s, trening-sat 0s)
+  alibi s1 step 5000 train 4.573 val 4.470 ppl 87.3 (958s, trening-sat 0s)
+  alibi s1 step 6000 train 4.633 val 4.377 ppl 79.6 (1149s, trening-sat 0s)
+  alibi s1 step 7000 train 4.243 val 4.306 ppl 74.1 (1341s, trening-sat 0s)
+  alibi s1 step 8000 train 4.109 val 4.246 ppl 69.8 (1531s, trening-sat 0s)
+  alibi s1 step 9000 train 4.328 val 4.207 ppl 67.2 (1722s, trening-sat 0s)
+  alibi s1 step 10000 train 4.286 val 4.186 ppl 65.8 (1913s, trening-sat 0s)
+  alibi s1 step 10999 train 4.293 val 4.179 ppl 65.3 (2104s, trening-sat 0s)
+EVAL alibi s1 L=512 val_ppl=65.67 test_ppl=71.48 last512=71.48
+EVAL alibi s1 L=1024 val_ppl=63.03 test_ppl=68.54 last512=65.78
+EVAL alibi s1 L=4096 val_ppl=61.51 test_ppl=67.01 last512=66.15
+EVAL alibi s1 L=8192 val_ppl=61.30 test_ppl=66.79 last512=64.79

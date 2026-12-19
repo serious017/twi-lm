@@ -1,0 +1,31 @@
+nope s1: ne-embedding parametri 13,092,096
+  nope s1 step 0 train 10.890 val 10.838 ppl 50901.9 (2s)
+  nope s1 step 500 train 6.030 val 5.903 ppl 366.1 (73s)
+  nope s1 step 1000 train 5.630 val 5.508 ppl 246.6 (143s)
+  nope s1 step 1500 train 5.276 val 5.243 ppl 189.2 (214s)
+  nope s1 step 2000 train 4.917 val 5.040 ppl 154.5 (285s)
+  nope s1 step 2500 train 4.716 val 4.874 ppl 130.9 (356s)
+  nope s1 step 3000 train 4.536 val 4.759 ppl 116.6 (426s)
+  nope s1 step 3500 train 4.592 val 4.653 ppl 104.9 (497s)
+  nope s1 step 4000 train 4.563 val 4.576 ppl 97.1 (568s)
+  nope s1 step 4500 train 4.383 val 4.483 ppl 88.5 (638s)
+  nope s1 step 5000 train 4.580 val 4.403 ppl 81.7 (709s)
+  nope s1 step 5500 train 4.326 val 4.337 ppl 76.5 (780s)
+  nope s1 step 6000 train 4.303 val 4.286 ppl 72.6 (850s)
+  nope s1 step 6500 train 4.408 val 4.242 ppl 69.6 (921s)
+  nope s1 step 7000 train 4.319 val 4.192 ppl 66.2 (992s)
+  nope s1 step 7500 train 4.305 val 4.145 ppl 63.1 (1063s)
+  nope s1 step 8000 train 4.243 val 4.113 ppl 61.1 (1133s)
+  nope s1 step 8500 train 3.742 val 4.076 ppl 58.9 (1204s)
+  nope s1 step 9000 train 4.241 val 4.045 ppl 57.1 (1275s)
+  nope s1 step 9500 train 4.124 val 4.020 ppl 55.7 (1345s)
+  nope s1 step 10000 train 4.163 val 4.001 ppl 54.7 (1416s)
+  nope s1 step 10500 train 4.326 val 3.982 ppl 53.6 (1487s)
+  nope s1 step 11000 train 4.011 val 3.972 ppl 53.1 (1558s)
+  nope s1 step 11500 train 4.059 val 3.968 ppl 52.9 (1628s)
+  nope s1 step 11999 train 4.123 val 3.965 ppl 52.7 (1699s)
+EVAL nope s1 L=512 val_ppl=54.65 test_ppl=54.48 last512=54.48
+EVAL nope s1 L=1024 val_ppl=105.12 test_ppl=103.52 last512=195.69
+EVAL nope s1 L=2048 val_ppl=2440.45 test_ppl=2253.56 last512=157414.91
+EVAL nope s1 L=4096 val_ppl=45262.24 test_ppl=39642.22 last512=1004969.89
+EVAL nope s1 L=8192 val_ppl=278621.03 test_ppl=258759.82 last512=1830709.08

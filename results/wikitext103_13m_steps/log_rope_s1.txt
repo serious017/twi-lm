@@ -1,0 +1,31 @@
+rope s1: ne-embedding parametri 13,092,096
+  rope s1 step 0 train 10.891 val 10.839 ppl 50980.1 (3s)
+  rope s1 step 500 train 5.762 val 5.620 ppl 275.8 (79s)
+  rope s1 step 1000 train 5.172 val 5.043 ppl 155.0 (156s)
+  rope s1 step 1500 train 4.715 val 4.703 ppl 110.3 (233s)
+  rope s1 step 2000 train 4.340 val 4.510 ppl 91.0 (309s)
+  rope s1 step 2500 train 4.188 val 4.375 ppl 79.5 (386s)
+  rope s1 step 3000 train 4.038 val 4.298 ppl 73.5 (462s)
+  rope s1 step 3500 train 4.183 val 4.214 ppl 67.6 (539s)
+  rope s1 step 4000 train 4.087 val 4.166 ppl 64.4 (615s)
+  rope s1 step 4500 train 4.019 val 4.105 ppl 60.6 (692s)
+  rope s1 step 5000 train 4.176 val 4.053 ppl 57.6 (769s)
+  rope s1 step 5500 train 3.986 val 4.014 ppl 55.3 (845s)
+  rope s1 step 6000 train 3.988 val 3.973 ppl 53.1 (922s)
+  rope s1 step 6500 train 4.094 val 3.941 ppl 51.4 (998s)
+  rope s1 step 7000 train 4.012 val 3.910 ppl 49.9 (1075s)
+  rope s1 step 7500 train 4.017 val 3.868 ppl 47.9 (1151s)
+  rope s1 step 8000 train 3.969 val 3.837 ppl 46.4 (1228s)
+  rope s1 step 8500 train 3.471 val 3.815 ppl 45.4 (1305s)
+  rope s1 step 9000 train 3.966 val 3.789 ppl 44.2 (1381s)
+  rope s1 step 9500 train 3.843 val 3.766 ppl 43.2 (1458s)
+  rope s1 step 10000 train 3.901 val 3.749 ppl 42.5 (1534s)
+  rope s1 step 10500 train 4.078 val 3.733 ppl 41.8 (1611s)
+  rope s1 step 11000 train 3.759 val 3.724 ppl 41.4 (1687s)
+  rope s1 step 11500 train 3.794 val 3.721 ppl 41.3 (1764s)
+  rope s1 step 11999 train 3.863 val 3.717 ppl 41.2 (1840s)
+EVAL rope s1 L=512 val_ppl=42.51 test_ppl=42.38 last512=42.38
+EVAL rope s1 L=1024 val_ppl=73.20 test_ppl=71.95 last512=121.00
+EVAL rope s1 L=2048 val_ppl=143.37 test_ppl=137.85 last512=291.28
+EVAL rope s1 L=4096 val_ppl=235.28 test_ppl=224.63 last512=375.32
+EVAL rope s1 L=8192 val_ppl=339.26 test_ppl=327.43 last512=516.60

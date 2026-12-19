@@ -1,0 +1,30 @@
+OK  test_param_matching
+OK  test_causality_all
+OK  test_chunked_equals_full
+OK  test_lm_phase_attention_matches_reference
+OK  test_alibi_bias_sign
+OK  test_long_eval_finite_and_backward
+OK  test_fast_path_matches_reference_cpu
+OK  test_fast2_matches_reference_cpu
+OK  test_fast2_long_context_cpu
+   gubitak ref 10.98247 fast 10.98218 fast2 10.98218
+   rel. greska gradijenta vs ref: fast 3.97e-02  fast2 3.98e-02;  fast vs fast2 1.88e-02
+OK  test_fast2_matches_fast_cuda_bf16
+   gubitak fp64 10.8500662 fast 10.8500662 fast2+triton 10.8500662
+   najveca rel. greska gradijenta vs fp64: fast 1.42e-03  fast2+triton 1.47e-03
+OK  test_fast2_triton_matches_fast_chunk_cuda
+   gubitak fp64 10.8532467 fast2 10.8532467 fast3 10.8532467  (eval 10.8503628 / 10.8503628)
+   najveca rel. greska gradijenta vs fp64: fast2 1.53e-03  fast3 1.23e-03  bafer 9.6e-10
+OK  test_fast3_matches_fast2_triton_cuda
+OK  test_qk_bias_trick_exact
+OK  test_qk_bias_trick_long_bf16
+OK  test_kerple_fire
+OK  test_flex_matches_reference_cuda
+OK  test_fast_matches_reference_cuda_bf16
+OK  test_scan_backward_math
+OK  test_carry_matrix_exact
+OK  test_triton_scan_cuda
+OK  test_rope_bf16_precision
+OK  test_hybrid_and_yarn
+OK  test_ema_center_strictly_causal_in_training
+23 testova prošlo

@@ -1,0 +1,32 @@
+alibi s2: ne-embedding parametri 13,092,096
+W1212 19:41:14.917000 609822 twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/0] Not enough SMs to use max_autotune_gemm mode
+  alibi s2 step 0 train 10.875 val 10.834 ppl 50738.7 (6s)
+  alibi s2 step 500 train 5.478 val 5.514 ppl 248.2 (75s)
+  alibi s2 step 1000 train 4.934 val 4.984 ppl 146.1 (144s)
+  alibi s2 step 1500 train 4.797 val 4.727 ppl 113.0 (213s)
+  alibi s2 step 2000 train 4.542 val 4.531 ppl 92.9 (281s)
+  alibi s2 step 2500 train 4.361 val 4.384 ppl 80.2 (350s)
+  alibi s2 step 3000 train 4.458 val 4.299 ppl 73.6 (419s)
+  alibi s2 step 3500 train 4.353 val 4.224 ppl 68.3 (488s)
+  alibi s2 step 4000 train 4.096 val 4.175 ppl 65.0 (557s)
+  alibi s2 step 4500 train 4.236 val 4.114 ppl 61.2 (626s)
+  alibi s2 step 5000 train 3.777 val 4.071 ppl 58.6 (694s)
+  alibi s2 step 5500 train 4.307 val 4.030 ppl 56.2 (763s)
+  alibi s2 step 6000 train 3.848 val 3.982 ppl 53.6 (832s)
+  alibi s2 step 6500 train 4.146 val 3.954 ppl 52.1 (901s)
+  alibi s2 step 7000 train 4.044 val 3.920 ppl 50.4 (970s)
+  alibi s2 step 7500 train 3.948 val 3.887 ppl 48.8 (1038s)
+  alibi s2 step 8000 train 3.919 val 3.845 ppl 46.8 (1107s)
+  alibi s2 step 8500 train 4.072 val 3.815 ppl 45.4 (1176s)
+  alibi s2 step 9000 train 3.882 val 3.794 ppl 44.5 (1245s)
+  alibi s2 step 9500 train 3.732 val 3.772 ppl 43.5 (1314s)
+  alibi s2 step 10000 train 3.784 val 3.757 ppl 42.8 (1382s)
+  alibi s2 step 10500 train 3.894 val 3.742 ppl 42.2 (1451s)
+  alibi s2 step 11000 train 3.877 val 3.733 ppl 41.8 (1520s)
+  alibi s2 step 11500 train 3.843 val 3.729 ppl 41.6 (1589s)
+  alibi s2 step 11999 train 3.876 val 3.726 ppl 41.5 (1658s)
+EVAL alibi s2 L=512 val_ppl=42.85 test_ppl=42.94 last512=42.94
+EVAL alibi s2 L=1024 val_ppl=40.90 test_ppl=40.93 last512=38.56
+EVAL alibi s2 L=2048 val_ppl=39.92 test_ppl=39.91 last512=39.67
+EVAL alibi s2 L=4096 val_ppl=39.45 test_ppl=39.39 last512=38.83
+EVAL alibi s2 L=8192 val_ppl=39.23 test_ppl=38.95 last512=39.84

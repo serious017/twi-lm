@@ -1,0 +1,9 @@
+# PyTorch with CUDA 12.4 (NVIDIA GPU):
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+# Triton ships with the CUDA build of PyTorch.
+torch>=2.2
+numpy
+tiktoken
+pyarrow
+huggingface_hub
+matplotlib

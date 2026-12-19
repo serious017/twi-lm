@@ -1,0 +1,32 @@
+rope s2: ne-embedding parametri 13,092,096
+  rope s2 step 0 train 10.888 val 10.848 ppl 51433.2 (4s)
+  rope s2 step 500 train 5.578 val 5.608 ppl 272.5 (72s)
+  rope s2 step 1000 train 4.992 val 5.013 ppl 150.4 (141s)
+  rope s2 step 1500 train 4.719 val 4.657 ppl 105.3 (210s)
+  rope s2 step 2000 train 4.487 val 4.477 ppl 88.0 (279s)
+  rope s2 step 2500 train 4.338 val 4.343 ppl 77.0 (348s)
+  rope s2 step 3000 train 4.415 val 4.264 ppl 71.1 (417s)
+  rope s2 step 3500 train 4.322 val 4.195 ppl 66.4 (486s)
+  rope s2 step 4000 train 4.061 val 4.136 ppl 62.6 (554s)
+  rope s2 step 4500 train 4.202 val 4.077 ppl 59.0 (623s)
+  rope s2 step 5000 train 3.736 val 4.038 ppl 56.7 (692s)
+  rope s2 step 5500 train 4.281 val 3.996 ppl 54.4 (761s)
+  rope s2 step 6000 train 3.818 val 3.944 ppl 51.6 (830s)
+  rope s2 step 6500 train 4.095 val 3.916 ppl 50.2 (899s)
+  rope s2 step 7000 train 3.997 val 3.886 ppl 48.7 (967s)
+  rope s2 step 7500 train 3.892 val 3.852 ppl 47.1 (1036s)
+  rope s2 step 8000 train 3.874 val 3.812 ppl 45.3 (1105s)
+  rope s2 step 8500 train 4.032 val 3.782 ppl 43.9 (1174s)
+  rope s2 step 9000 train 3.833 val 3.762 ppl 43.0 (1243s)
+  rope s2 step 9500 train 3.683 val 3.740 ppl 42.1 (1312s)
+  rope s2 step 10000 train 3.757 val 3.726 ppl 41.5 (1381s)
+  rope s2 step 10500 train 3.870 val 3.712 ppl 40.9 (1449s)
+  rope s2 step 11000 train 3.842 val 3.700 ppl 40.5 (1518s)
+  rope s2 step 11500 train 3.822 val 3.697 ppl 40.3 (1587s)
+  rope s2 step 11999 train 3.855 val 3.694 ppl 40.2 (1656s)
+EVAL rope s2 L=512 val_ppl=41.43 test_ppl=41.50 last512=41.50
+W1212 19:40:31.808000 595770 twi-env/lib/python3.10/site-packages/torch/_inductor/utils.py:1137] [0/2] Not enough SMs to use max_autotune_gemm mode
+EVAL rope s2 L=1024 val_ppl=77.53 test_ppl=76.67 last512=140.46
+EVAL rope s2 L=2048 val_ppl=169.21 test_ppl=164.75 last512=393.30
+EVAL rope s2 L=4096 val_ppl=336.73 test_ppl=330.98 last512=799.95
+EVAL rope s2 L=8192 val_ppl=679.12 test_ppl=657.66 last512=1944.94

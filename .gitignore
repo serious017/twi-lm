@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+._*
+*.pt
+datasets/
+figures/
+twi-env/
+.venv/
+results_*/

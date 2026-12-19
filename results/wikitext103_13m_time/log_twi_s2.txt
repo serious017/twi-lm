@@ -1,0 +1,35 @@
+twi s2: ne-embedding parametri 13,092,852
+  twi s2 step 0 train 10.913 val 10.878 ppl 52998.3 (7s, trening-sat 0s)
+  twi s2 step 500 train 5.489 val 5.542 ppl 255.2 (82s, trening-sat 72s)
+  twi s2 step 1000 train 4.883 val 4.901 ppl 134.4 (158s, trening-sat 145s)
+  twi s2 step 1500 train 4.673 val 4.616 ppl 101.1 (233s, trening-sat 218s)
+  twi s2 step 2000 train 4.438 val 4.447 ppl 85.4 (309s, trening-sat 291s)
+  twi s2 step 2500 train 4.301 val 4.322 ppl 75.3 (384s, trening-sat 365s)
+  twi s2 step 3000 train 4.385 val 4.241 ppl 69.5 (459s, trening-sat 438s)
+  twi s2 step 3500 train 4.301 val 4.167 ppl 64.5 (535s, trening-sat 511s)
+  twi s2 step 4000 train 4.042 val 4.123 ppl 61.7 (610s, trening-sat 584s)
+  twi s2 step 4500 train 4.185 val 4.059 ppl 57.9 (686s, trening-sat 657s)
+  twi s2 step 5000 train 3.745 val 4.029 ppl 56.2 (761s, trening-sat 730s)
+  twi s2 step 5500 train 4.251 val 3.989 ppl 54.0 (837s, trening-sat 803s)
+  twi s2 step 6000 train 3.824 val 3.938 ppl 51.3 (912s, trening-sat 877s)
+  twi s2 step 6500 train 4.102 val 3.915 ppl 50.2 (988s, trening-sat 950s)
+  twi s2 step 7000 train 4.009 val 3.884 ppl 48.6 (1063s, trening-sat 1023s)
+  twi s2 step 7500 train 3.911 val 3.854 ppl 47.2 (1139s, trening-sat 1096s)
+  twi s2 step 8000 train 3.878 val 3.820 ppl 45.6 (1214s, trening-sat 1169s)
+  twi s2 step 8500 train 4.026 val 3.788 ppl 44.2 (1290s, trening-sat 1242s)
+  twi s2 step 9000 train 3.841 val 3.765 ppl 43.2 (1365s, trening-sat 1316s)
+  twi s2 step 9500 train 3.687 val 3.739 ppl 42.1 (1441s, trening-sat 1389s)
+  twi s2 step 10000 train 3.727 val 3.724 ppl 41.4 (1516s, trening-sat 1462s)
+  twi s2 step 10500 train 3.845 val 3.697 ppl 40.3 (1592s, trening-sat 1535s)
+  twi s2 step 11000 train 3.817 val 3.676 ppl 39.5 (1667s, trening-sat 1608s)
+  twi s2 step 11500 train 3.749 val 3.663 ppl 39.0 (1743s, trening-sat 1681s)
+  twi s2 step 11999 train 3.780 val 3.650 ppl 38.5 (1818s, trening-sat 1754s)
+  twi s2 step 12000 train 3.736 val 3.650 ppl 38.5 (1820s, trening-sat 1755s)
+  twi s2 step 12500 train 3.453 val 3.643 ppl 38.2 (1896s, trening-sat 1828s)
+  twi s2 step 13000 train 3.612 val 3.640 ppl 38.1 (1971s, trening-sat 1901s)
+  twi s2 step 13500 train 3.736 val 3.638 ppl 38.0 (2047s, trening-sat 1974s)
+EVAL twi s2 L=512 val_ppl=39.25 test_ppl=39.25 last512=39.25
+EVAL twi s2 L=1024 val_ppl=37.52 test_ppl=37.48 last512=35.44
+EVAL twi s2 L=2048 val_ppl=36.88 test_ppl=36.79 last512=36.70
+EVAL twi s2 L=4096 val_ppl=36.60 test_ppl=36.51 last512=36.42
+EVAL twi s2 L=8192 val_ppl=36.68 test_ppl=36.29 last512=37.42
