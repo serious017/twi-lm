@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="TWI, Temporal Wave Intelligence" width="100%">
+</p>
+
 # TWI: Temporal Wave Intelligence
 
 Code, training logs and raw results for the paper
@@ -32,6 +36,10 @@ that comes from the query token. One head per layer has no horizon at all. The d
 folded exactly into the dot product (three base-64 digits of the key position, see
 `qk_bias_augment` in `lm/model.py`), so training and inference use a stock FlashAttention kernel.
 
+<p align="center">
+  <img src="assets/twi_block.png" alt="One TWI block" width="460">
+</p>
+
 ## Results at a glance
 
 FineWeb-Edu test perplexity, trained on 512 tokens. Lower is better.
@@ -48,6 +56,33 @@ At 350M TWI also lowers LAMBADA perplexity from 64.39 to 56.76. The two TWI seed
 NoPE), the ablations, the 16k/32k evaluation and the passkey test are in the paper, and every number
 there can be traced to a file under `results/`.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>Perplexity against context length, 125M</b><br>
+<img src="assets/perplexity_125m.png" alt="125M test perplexity against evaluation length"><br>
+Same training time for every model. Only TWI, ALiBi, KERPLE and FoX keep working past the training length. TWI is lowest at every length.
+</td>
+<td width="50%" valign="top">
+<b>Equal number of steps, 125M</b><br>
+<img src="assets/equal_steps_125m.png" alt="125M validation perplexity over 30,000 steps"><br>
+Validation perplexity over 30,000 steps. TWI pulls ahead of ALiBi early and stays about 3.5 to 5% ahead with both seeds.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Learning-rate sweep, 31M</b><br>
+<img src="assets/lr_sweep_31m.png" alt="Learning-rate sweep for TWI and ALiBi at 31M"><br>
+Both models get the same four learning rates. TWI is better at every rate, so the gap does not come from tuning.
+</td>
+<td width="50%" valign="top">
+<b>What each part contributes, 13M</b><br>
+<img src="assets/ablations_13m.png" alt="Ablations of the TWI block at 13M"><br>
+Removing the phase or the learned horizon costs the most on long context. A resonator in front of plain ALiBi attention does not get the same result.
+</td>
+</tr>
+</table>
+
 ## Layout
 
 ```
@@ -57,6 +92,7 @@ fox/        the two files that turn lm/ into the FoX baseline, plus its tests
 tests/      unit tests (causality, exact bias folding, scan gradients, fused kernels)
 scripts/    one shell script per experiment, long-context and passkey eval, figures
 results/    results.jsonl and the full training log of every run in the paper
+assets/     the banner and the figures shown on this page
 data/       checksums of the data we trained on
 LAB_LOG.md  the dated lab log with every pre-registered plan and criterion
 ```
