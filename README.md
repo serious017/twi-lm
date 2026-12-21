@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/45c019c6-f8d5-4152-ae39-dd9471b50739
+https://github.com/user-attachments/assets/54842b2a-00b2-425b-a393-b17fe4a81aa9
 
 # TWI: Temporal Wave Intelligence
 
