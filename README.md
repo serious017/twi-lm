@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="assets/banner.png" alt="TWI, Temporal Wave Intelligence" width="100%">
-</p>
+https://github.com/user-attachments/assets/58e8ec72-a770-4880-8391-4f74e25a5044
 
 # TWI: Temporal Wave Intelligence
+
+**Patent pending.** The method in this repository is the subject of Serbian patent application P-2026/1507.
 
 Code, training logs and raw results for the paper
 *Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings*.
@@ -97,7 +97,7 @@ fox/        the two files that turn lm/ into the FoX baseline, plus its tests
 tests/      unit tests (causality, exact bias folding, scan gradients, fused kernels)
 scripts/    one shell script per experiment, long-context and passkey eval, figures
 results/    results.jsonl and the full training log of every run in the paper
-assets/     the banner and the figures shown on this page
+assets/     the video (twi_video.mp4), the banner and the figures shown on this page
 data/       checksums of the data we trained on
 LAB_LOG.md  the dated lab log with every pre-registered plan and criterion
 ```
